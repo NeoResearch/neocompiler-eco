@@ -5,7 +5,9 @@
 </p>
 
 
-## NeoCompiler Eco 3+
+## NeoCompiler Eco 3+ — Archived
+
+This repository has been archived and is no longer actively maintained.
 
 <p align="center">
     <img
